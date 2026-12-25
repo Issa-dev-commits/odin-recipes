@@ -1,0 +1,91 @@
+body {
+  background-color: rgb(219, 156, 98);
+  font-family: "Times New Roman", Times, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.main-card {
+  background-color: blanchedalmond;
+}
+
+.main-card,
+.main-card-recipe {
+  width: 900px;
+  padding: 8px;
+  margin: 40px auto;
+}
+
+.main-card h1 {
+  background-color: #9ee4e4;
+  text-align: center;
+  padding: 6px;
+  font-style: italic;
+  margin-top: 0;
+}
+
+.main-recipe-list {
+  list-style: none;
+  padding: 0px;
+  margin: 0;
+}
+
+.main-recipe-list a {
+  text-decoration: none;
+  display: block;
+}
+
+.recipe-link {
+  padding: 8px;
+  margin-bottom: 6px;
+}
+
+.gyoza {
+  color: hsl(33, 100%, 88%);
+  background-color: blueviolet;
+}
+
+.fricassee {
+  color: whitesmoke;
+  background-color: crimson;
+}
+
+.shanks {
+  color: white;
+  background-color: darkslategrey;
+}
+
+.main-card-recipe {
+  background-color: hwb(0 5% 95%);
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+  border: 2px solid lab(90.06% -19.63 -6.41);
+  border-radius: 10px;
+}
+
+.home-link {
+  display: inline-block;
+  background-color: chocolate;
+  color: wheat;
+  padding: 8px;
+  text-decoration: none;
+}
+
+.section-title {
+  margin-top: 0;
+}
+
+.recipe-section {
+  background-color: rgb(45, 61, 61);
+  border: 2px solid lab(90.06% -19.63 -6.41);
+  border-radius: 10px;
+  padding: 8px;
+  margin: 8px 0;
+}
